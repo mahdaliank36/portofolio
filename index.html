@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahdalia Nur Kamila — Portofolio</title>
+  <meta name="description" content="Portofolio Mahdalia Nur Kamila, siswa 12 TJKT SMKN 1 Giritontro yang tertarik pada UI/UX Design dan Bahasa Asing." />
+
+  <!-- Google Fonts: Fraunces (display/judul), Plus Jakarta Sans (body/teks), Space Mono (label/tag) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!--
+    STRUKTUR FOLDER PROYEK INI:
+    index.html
+    style.css
+    script.js
+    assets/
+      img/
+        profile.jpg     <- foto profil (Hero Section)
+        project-1.jpg   <- gambar proyek (Projects Section)
+    Pastikan struktur folder di atas tetap sama saat dibuka di VS Code,
+    supaya gambar bisa tampil dengan benar.
+  -->
+
+  <!-- File CSS eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================= NAVBAR ======================= -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="#beranda" class="navbar__logo">MK<span class="navbar__logo-dot">.</span></a>
+
+      <nav class="navbar__menu" id="navMenu">
+        <a href="#beranda" class="nav-link active-link" data-nav>Beranda</a>
+        <a href="#tentang" class="nav-link" data-nav>Tentang</a>
+        <a href="#proyek" class="nav-link" data-nav>Proyek</a>
+        <a href="#kontak" class="nav-link" data-nav>Kontak</a>
+      </nav>
+
+      <a href="#kontak" class="btn btn--small btn--accent navbar__cta">Hubungi Saya</a>
+
+      <!-- Tombol menu hamburger untuk tampilan mobile -->
+      <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= HERO SECTION ======================= -->
+    <section class="hero" id="beranda">
+      <div class="hero__grid container">
+
+        <div class="hero__text" data-reveal>
+          <p class="eyebrow">// Portofolio Siswa</p>
+          <h1 class="hero__title">
+            Halo, saya <span class="hero__title-accent">Mahdalia<br>Nur Kamila</span>
+          </h1>
+          <p class="hero__subtitle">
+            Siswa kelas <strong>12 TJKT</strong> (Teknik Jaringan Komputer dan Telekomunikasi)
+            di <strong>SMKN 1 Giritontro</strong> — sedang menekuni dunia
+            <strong>UI/UX Design</strong> dan senang mempelajari bahasa asing.
+          </p>
+
+          <!-- Tag minat, silakan tambah/ubah sesuai kebutuhan -->
+          <div class="tag-row">
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">Bahasa Asing</span>
+            <span class="tag">Jaringan &amp; Telekomunikasi</span>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#kontak" class="btn btn--accent">Hubungi Saya</a>
+            <a href="#proyek" class="btn btn--ghost">Lihat Proyek</a>
+          </div>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <div class="photo-frame">
+            <!-- Penanda sudut ala bingkai desain / artboard -->
+            <span class="photo-frame__corner tl"></span>
+            <span class="photo-frame__corner tr"></span>
+            <span class="photo-frame__corner bl"></span>
+            <span class="photo-frame__corner br"></span>
+
+            <!--
+              GANTI FOTO PROFIL DI SINI:
+              1. Siapkan foto (disarankan rasio potret, contoh 500x600px), rename bebas, misal "profil.jpg"
+              2. Taruh file foto ke dalam folder: assets/img/
+              3. Ganti nilai src di bawah ini sesuai nama file fotomu, contoh: "assets/img/profil.jpg"
+            -->
+            <img
+              src="assets/img/profile.jpg"
+              alt="Foto profil Mahdalia Nur Kamila"
+              class="photo-frame__img"
+            />
+
+            <span class="photo-frame__badge">
+              <span class="photo-frame__badge-dot"></span>
+              Kelas 12 TJKT
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- garis bantu titik-titik dekoratif ala kanvas desain -->
+      <div class="hero__grid-lines" aria-hidden="true"></div>
+    </section>
+
+    <!-- ======================= ABOUT / MINAT & HOBI SECTION ======================= -->
+    <section class="about" id="tentang">
+      <div class="container">
+        <p class="eyebrow">// Tentang Saya</p>
+        <h2 class="section-title">Minat &amp; Hobi</h2>
+        <p class="section-desc">
+          Berikut hal-hal yang saya tekuni dan sukai di luar kegiatan belajar sehari-hari.
+        </p>
+
+        <div class="about__grid">
+
+          <!-- Kelompok kartu: MINAT -->
+          <div class="about__group" data-reveal>
+            <h3 class="about__group-title">Minat</h3>
+            <div class="card-list">
+
+              <div class="info-card">
+                <div class="info-card__icon">🎨</div>
+                <div>
+                  <h4>UI/UX Design</h4>
+                  <p>Tertarik merancang tampilan digital yang fungsional, rapi, dan enak digunakan pengguna.</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-card__icon">🌐</div>
+                <div>
+                  <h4>Bahasa Asing</h4>
+                  <p>Senang mempelajari bahasa baru sebagai bekal komunikasi di dunia kerja maupun industri kreatif.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Kelompok kartu: HOBI -->
+          <div class="about__group" data-reveal>
+            <h3 class="about__group-title">Hobi</h3>
+            <div class="card-list">
+
+              <div class="info-card">
+                <div class="info-card__icon">📚</div>
+                <div>
+                  <h4>Membaca</h4>
+                  <p>Menambah wawasan dan referensi ide baru lewat buku maupun artikel.</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-card__icon">🍳</div>
+                <div>
+                  <h4>Memasak</h4>
+                  <p>Bereksperimen dengan resep baru sebagai cara bersantai sekaligus melatih ketelitian.</p>
+                </div>
+              </div>
+
+              <div class="info-card">
+                <div class="info-card__icon">✂️</div>
+                <div>
+                  <h4>Membuat Kerajinan</h4>
+                  <p>Menyalurkan sisi kreatif lewat kerajinan tangan sederhana dari bahan di sekitar.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= PROJECTS SECTION ======================= -->
+    <section class="projects" id="proyek">
+      <div class="container">
+        <p class="eyebrow">// Karya</p>
+        <h2 class="section-title">Proyek</h2>
+        <p class="section-desc">
+          Salah satu proyek yang pernah saya kerjakan di bidang pengembangan web.
+        </p>
+
+        <!--
+          TAMBAH PROYEK BARU:
+          Salin seluruh blok <article class="project-card"> ... </article> di bawah ini,
+          lalu tempel setelahnya dan ubah isi teks, gambar, serta link sesuai proyek baru.
+        -->
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+
+            <div class="project-card__browser">
+              <div class="project-card__browser-bar">
+                <span></span><span></span><span></span>
+              </div>
+              <!--
+                GANTI GAMBAR PROYEK DI SINI:
+                1. Siapkan screenshot/gambar proyek (disarankan rasio 16:10, contoh 800x500px)
+                2. Taruh file gambar ke dalam folder: assets/img/
+                3. Ganti nilai src di bawah ini sesuai nama file gambarmu
+              -->
+              <img
+                src="assets/img/project-1.jpeg"
+                alt="Tampilan Website E-Commerce Tiket Wisata Pantai Paranggupito"
+                class="project-card__img"
+              />
+            </div>
+
+            <div class="project-card__body">
+              <h3>Website E-Commerce Tiket Wisata Pantai Paranggupito</h3>
+              <p>
+                Website untuk pemesanan dan pembelian tiket wisata Pantai Paranggupito
+                secara online, memudahkan wisatawan membeli tiket tanpa antre di lokasi.
+              </p>
+
+              <div class="tag-row">
+                <span class="tag tag--small">HTML</span>
+                <span class="tag tag--small">CSS</span>
+                <span class="tag tag--small">JavaScript</span>
+                <span class="tag tag--small">E-Commerce</span>
+              </div>
+
+              <div class="project-card__actions">
+                <!-- GANTI LINK DEMO DI SINI -->
+                <a href="#" class="btn btn--accent btn--small" target="_blank" rel="noopener">Lihat Demo ↗</a>
+                <!-- GANTI LINK GITHUB PROYEK DI SINI -->
+                <a href="#" class="btn btn--ghost btn--small" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACT SECTION ======================= -->
+    <section class="contact" id="kontak">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">// Hubungi Saya</p>
+        <h2 class="section-title section-title--light">Mari Terhubung</h2>
+        <p class="section-desc section-desc--light">
+          Terbuka untuk diskusi, kolaborasi proyek, maupun sekadar bertegur sapa.
+        </p>
+
+        <div class="contact__grid">
+
+          <!-- GANTI EMAIL DI SINI -->
+          <a href="mailto:mahdaliank36@gmail.com" class="contact-card">
+            <span class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11Z"/><path d="m4 6 8 6 8-6"/></svg>
+            </span>
+            <span>
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">mahdaliank36@gmail.com</span>
+            </span>
+          </a>
+
+          <!-- GANTI USERNAME GITHUB DI SINI -->
+          <a href="https://github.com/mahdaliank36" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.19c0 4.49 2.87 8.3 6.84 9.65.5.1.68-.22.68-.49 0-.24-.01-1.03-.01-1.87-2.78.61-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.19C22 6.58 17.52 2 12 2Z"/></svg>
+            </span>
+            <span>
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">mahdaliank36</span>
+            </span>
+          </a>
+
+          <!-- GANTI LINK INSTAGRAM DI SINI -->
+          <a href="https://instagram.com/milafluous" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span>
+              <span class="contact-card__label">Instagram</span>
+              <span class="contact-card__value">@milafluous</span>
+            </span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="tahunSekarang"></span> Mahdalia Nur Kamila. Dibuat dengan ❤ untuk portofolio kelas 12 TJKT.</p>
+    </div>
+  </footer>
+
+  <!-- File JavaScript eksternal -->
+  <script src="script.js"></script>
+</body>
+</html>
